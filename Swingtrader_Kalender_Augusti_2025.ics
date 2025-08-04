@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+SUMMARY:US Non-Farm Payrolls (NFP)
+DESCRIPTION:USA:s jobbrapport – påverkar USD, aktier och krypto.
+DTSTART;TZID=America/New_York:20250801T083000
+DTEND;TZID=America/New_York:20250801T093000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ISM Services PMI & Trade Balance
+DESCRIPTION:Indikatorer för ekonomisk aktivitet och import/export.
+DTSTART;TZID=America/New_York:20250805T100000
+DTEND;TZID=America/New_York:20250805T110000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:US Consumer Price Index (CPI)
+DESCRIPTION:Kritisk inflationsdata – påverkar räntor och marknadsrisk.
+DTSTART;TZID=America/New_York:20250812T083000
+DTEND;TZID=America/New_York:20250812T093000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:US Producer Price Index (PPI)
+DESCRIPTION:Producentinflation – tidig indikator för CPI.
+DTSTART;TZID=America/New_York:20250814T083000
+DTEND;TZID=America/New_York:20250814T093000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Import/Export Price Index
+DESCRIPTION:Kostnadsinflation kopplad till handel.
+DTSTART;TZID=America/New_York:20250815T100000
+DTEND;TZID=America/New_York:20250815T110000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:JOLTS Job Openings
+DESCRIPTION:Data om antalet lediga jobb i USA – arbetsmarknadstrend.
+DTSTART;TZID=America/New_York:20250819T100000
+DTEND;TZID=America/New_York:20250819T110000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Palantir Q2 Earnings
+DESCRIPTION:Viktig rapport för tech sentiment.
+DTSTART;TZID=America/New_York:20250804T090000
+DTEND;TZID=America/New_York:20250804T100000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Shopify & Disney Q2 Earnings
+DESCRIPTION:Volatilitet i retail/streaming/tech-sektorer.
+DTSTART;TZID=America/New_York:20250806T090000
+DTEND;TZID=America/New_York:20250806T100000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Warner Bros & Toyota Earnings
+DESCRIPTION:Sektorreaktioner inom media och fordon.
+DTSTART;TZID=America/New_York:20250807T090000
+DTEND;TZID=America/New_York:20250807T100000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BTC/ETH Selloff efter ETF-utflöden
+DESCRIPTION:Större likvidation i krypto – bevaka prisnivåer.
+DTSTART;TZID=America/New_York:20250801T100000
+DTEND;TZID=America/New_York:20250801T110000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bullish Crypto IPO (ansökan)
+DESCRIPTION:Kan påverka sentiment bland cryptoaktier.
+DTSTART;TZID=America/New_York:20250801T140000
+DTEND;TZID=America/New_York:20250801T150000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ETHGlobal NYC & Layer-2-konferenser
+DESCRIPTION:Event-drivna rörelser i ETH och altcoins.
+DTSTART;TZID=America/New_York:20250810T120000
+DTEND;TZID=America/New_York:20250810T130000
+END:VEVENT
+END:VCALENDAR
